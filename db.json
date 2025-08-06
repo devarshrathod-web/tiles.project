@@ -1,0 +1,40 @@
+{
+  "tiles": [
+    {
+      "id": 1,
+      "name": "Marble Carrara",
+      "image": "https://picsum.photos/seed/marble/100",
+      "textureUrl": "https://picsum.photos/seed/marble/512"
+    },
+    {
+      "id": 2,
+      "name": "Oak Wood",
+      "image": "https://picsum.photos/seed/oak/100",
+      "textureUrl": "https://picsum.photos/seed/oak/512"
+    },
+    {
+      "id": 3,
+      "name": "Ceramic Metro",
+      "image": "https://picsum.photos/seed/ceramic/100",
+      "textureUrl": "https://picsum.photos/seed/ceramic/512"
+    },
+    {
+      "id": 4,
+      "name": "Travertine",
+      "image": "https://picsum.photos/seed/travertine/100",
+      "textureUrl": "https://picsum.photos/seed/travertine/512"
+    },
+    {
+      "id": 5,
+      "name": "Hexagon Mosaic",
+      "image": "https://picsum.photos/seed/hexagon/100",
+      "textureUrl": "https://picsum.photos/seed/hexagon/512"
+    },
+    {
+      "id": 6,
+      "name": "Slate Dark",
+      "image": "https://picsum.photos/seed/slate/100",
+      "textureUrl": "https://picsum.photos/seed/slate/512"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+/* App.css */
+
+/* Global Layout */
+body, html, #root {
+  height: 100%;
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8f9fa;
+}
+
+/* Header */
+header {
+  background: #ffffff;
+  border-bottom: 1px solid #dee2e6;
+  padding: 1rem;
+}
+
+header h1 {
+  font-size: 1.8rem;
+  color: #343a40;
+  font-weight: 600;
+}
+
+header p {
+  font-size: 0.9rem;
+  color: #6c757d;
+}
+
+/* Left Panel */
+.sidebar {
+  width: 300px;
+  background: #ffffff;
+  border-right: 1px solid #dee2e6;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Tile Cards */
+.tile-card {
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+}
+
+.tile-card img {
+  width: 100%;
+  height: 100px;
+  object-fit: cover;
+}
+
+.tile-card.active {
+  border: 2px solid #007bff;
+  box-shadow: 0 4px 8px rgba(0, 123, 255, 0.2);
+}
+
+/* Tile Info */
+.tile-info img {
+  border: 1px solid #dee2e6;
+  border-radius: 4px;
+}
+
+/* 3D View */
+.canvas-container {
+  position: relative;
+  flex-grow: 1;
+  background: #e9ecef;
+}
+
+.canvas-loader {
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  color: #6c757d;
+}
+
+/* Room Selector Buttons */
+.room-btn {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #dee2e6;
+  background: #f8f9fa;
+  transition: 0.3s;
+}
+
+.room-btn:hover {
+  background: #e2e6ea;
+}
+
+.room-btn.active {
+  background: #007bff;
+  color: #fff;
+  border-color: #007bff;
+}
+.canvas-loader {
+  background: rgba(255, 255, 255, 0.8);
+  color: #333;
+  font-size: 1rem;
+  text-align: center;
+}
